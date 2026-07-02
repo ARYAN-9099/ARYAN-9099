@@ -1,5 +1,5 @@
 # 💫 About Me:
-🎓 3rd-year Computer Science & Engineering student<br>💻 Skilled in C++, Python, Java<br>🤖 Passionate about Artificial Intelligence & Machine Learning<br>🌱 Currently exploring advanced topics in AI/ML and problem-solving<br>🚀 Excited to contribute to open-source projects and innovative tech solutions
+🎓 4th-year Computer Science & Engineering student<br>💻 Skilled in Java, Python, C++<br>🤖 Passionate about Backend Devlopment, Scripting & Artificial Intelligence<br>🚀 Excited to contribute to open-source projects and innovative tech solutions
 
 
 ## 🌐 Socials:
